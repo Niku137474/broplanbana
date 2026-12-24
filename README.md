@@ -39,7 +39,7 @@ so use a local server.
 | `data-core.js` | Shared core data loaded on every visit |
 | `data/` | One data chunk per destination (100 files), loaded on demand |
 | `split_data.js` | Regenerates the `data/` chunks from a full `data.js` (not in this repo; chunks are the source here) |
-| `img/` | Destination photos served as `/img/<id>.webp` in production |
+| Photos | Not included in this repo; production serves them as `/img/<id>.webp` from Cloudflare KV |
 | `privacy.html`, `terms.html` | Privacy policy and terms |
 | `sw.js`, `manifest.json` | PWA service worker and manifest |
 
