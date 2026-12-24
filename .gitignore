@@ -1,0 +1,11 @@
+# Never commit deploy credentials or local working files
+.env
+*.env
+*token*.py
+*.bak
+*.bak-*
+__pycache__/
+.DS_Store
+STATUS.md
+*-log.md
+upload-manifest.json
