@@ -38,8 +38,7 @@ so use a local server.
 | `tools.js` | The 42 traveller tools |
 | `data-core.js` | Shared core data loaded on every visit |
 | `data/` | One data chunk per destination (100 files), loaded on demand |
-| `data.js` | Full data fallback |
-| `split_data.js` | Regenerates the `data/` chunks from `data.js` |
+| `split_data.js` | Regenerates the `data/` chunks from a full `data.js` (not in this repo; chunks are the source here) |
 | `img/` | Destination photos served as `/img/<id>.webp` in production |
 | `privacy.html`, `terms.html` | Privacy policy and terms |
 | `sw.js`, `manifest.json` | PWA service worker and manifest |

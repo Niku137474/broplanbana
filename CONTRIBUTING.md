@@ -19,5 +19,5 @@ labelled as estimates; never present a guide fare as a live fare.
 - There is no build step. Edit, serve the folder locally, and test
   at a phone width (390px) before opening a pull request.
 - Keep the home screen simple: From, To, and the plan wizard.
-- After editing `data.js`, run `node split_data.js` to regenerate
-  the destination chunks in `data/`.
+- Edit the destination chunk in `data/` directly and keep the
+  same data shape as the neighbouring destinations.
